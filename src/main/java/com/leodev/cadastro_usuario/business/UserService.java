@@ -42,5 +42,7 @@ public class UserService {
                         user.getName() : userEntity.getName())
                 .id(userEntity.getId())
                 .build();
+
+        repository.saveAndFlush(userUpdated);
     }
 }
